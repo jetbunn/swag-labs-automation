@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC16 Checkout Tanpa First Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>552d6d49-41e2-4244-9c64-80abeb1d3455</testCaseGuid>
+</TestCaseEntity>

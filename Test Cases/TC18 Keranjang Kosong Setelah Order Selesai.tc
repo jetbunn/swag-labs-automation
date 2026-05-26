@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC18 Keranjang Kosong Setelah Order Selesai</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e98d93a-199c-471c-8e11-8d628e13b7ea</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC12 Sort Produk Harga Rendah ke Tinggi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ddb335cf-9a08-4224-8540-10f76bbc363b</testCaseGuid>
+</TestCaseEntity>

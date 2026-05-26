@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10 Cek 6 Produk Tampil di Inventory</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>67734b36-fceb-47f7-ac03-84895bab0f54</testCaseGuid>
+</TestCaseEntity>

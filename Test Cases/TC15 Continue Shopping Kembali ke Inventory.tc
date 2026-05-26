@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC15 Continue Shopping Kembali ke Inventory</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1a7bc635-ef4c-4a3c-bb82-46c1f3e931dd</testCaseGuid>
+</TestCaseEntity>
